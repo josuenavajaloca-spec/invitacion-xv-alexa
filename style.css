@@ -1,0 +1,1875 @@
+/* =========================================
+   TEMA BELLA Y LA BESTIA
+   XV AÑOS DE ALEXA
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: #090505;
+    color: #f5e6b8;
+    overflow-x: hidden;
+}
+
+
+/* =========================================
+   COLORES
+========================================= */
+
+:root {
+    --negro: #090506;
+    --vino: #21070d;
+    --rojo: #8f0f1c;
+    --rojo-claro: #b51d2a;
+    --dorado: #d4af37;
+    --dorado-claro: #f5d77a;
+    --dorado-oscuro: #8c6828;
+    --crema: #f8edcf;
+}
+
+
+/* =========================================
+   PORTADA
+========================================= */
+
+.portada {
+    min-height: 100vh;
+
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at 50% 35%,
+            rgba(94, 7, 7, 0.35),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 20% 80%,
+            rgba(154, 20, 30, 0.20),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 80% 20%,
+            rgba(212, 175, 55, 0.15),
+            transparent 25%
+        ),
+        linear-gradient(
+            135deg,
+            #050304,
+            #300000 45%,
+            #090506
+        );
+
+    border: 1px solid var(--dorado-oscuro);
+}
+
+
+/* =========================================
+   MARCO DORADO
+========================================= */
+
+.portada::before,
+.bienvenida::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 12px;
+
+    border: 1px solid rgba(212, 175, 55, 0.65);
+
+    pointer-events: none;
+}
+
+.portada::after {
+    content: "✦";
+
+    position: absolute;
+
+    top: 22px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: var(--dorado);
+
+    font-size: 20px;
+
+    text-shadow:
+        0 0 10px rgba(212, 175, 55, 0.8);
+}
+
+
+/* =========================================
+   CONTENIDO
+========================================= */
+
+.contenido {
+    width: min(92%, 720px);
+
+    padding: 60px 30px;
+
+    position: relative;
+
+    z-index: 10;
+
+    animation: aparecer 1.5s ease forwards;
+}
+
+
+/* =========================================
+   TEXTO PEQUEÑO
+========================================= */
+
+.pequeno {
+    font-family: Georgia, serif;
+
+    font-size: 12px;
+
+    letter-spacing: 6px;
+
+    color: var(--dorado-claro);
+
+    margin-bottom: 20px;
+
+    text-transform: uppercase;
+
+    text-shadow:
+        0 0 10px rgba(212, 175, 55, 0.4);
+}
+
+
+/* =========================================
+   MIS XV AÑOS
+========================================= */
+
+h1 {
+    font-size: clamp(42px, 9vw, 82px);
+
+    font-weight: normal;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+
+    background:
+        linear-gradient(
+            120deg,
+            #8c6828,
+            #d4af37,
+            #fff0a6,
+            #b8862c,
+            #f5d77a,
+            #8c6828
+        );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+
+    background-size: 300% auto;
+
+    animation: dorado 7s linear infinite;
+
+    text-shadow:
+        0 0 25px rgba(212, 175, 55, 0.12);
+}
+
+
+/* =========================================
+   ORNAMENTO
+========================================= */
+
+.linea {
+    width: 150px;
+
+    height: 2px;
+
+    margin: 15px auto 20px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            var(--dorado),
+            var(--dorado-claro),
+            var(--dorado),
+            transparent
+        );
+
+    box-shadow:
+        0 0 12px rgba(212, 175, 55, 0.5);
+}
+
+
+/* =========================================
+   ALEXA
+========================================= */
+
+h2 {
+    font-size: clamp(65px, 14vw, 120px);
+
+    font-weight: normal;
+
+    font-style: italic;
+
+    margin-bottom: 18px;
+
+    background:
+        linear-gradient(
+            120deg,
+            #a87525,
+            #d4af37,
+            #fff0a6,
+            #c99b3b,
+            #f5d77a,
+            #8c6828
+        );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+
+    background-size: 300% auto;
+
+    animation: dorado 7s linear infinite;
+}
+
+
+/* =========================================
+   FECHA
+========================================= */
+
+.fecha {
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+
+    letter-spacing: 6px;
+
+    color: var(--dorado-claro);
+
+    margin-bottom: 35px;
+}
+
+
+/* =========================================
+   MENSAJE
+========================================= */
+
+.mensaje {
+    max-width: 500px;
+
+    margin: 0 auto 40px;
+
+    font-size: 17px;
+
+    line-height: 1.9;
+
+    color: #eadbb7;
+}
+
+
+/* =========================================
+   BOTÓN
+========================================= */
+
+.boton {
+    border: 1px solid var(--dorado);
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(100, 10, 10, 0.7),
+            rgba(40, 5, 5, 0.9)
+        );
+
+    color: var(--dorado-claro);
+
+    padding: 17px 38px;
+
+    font-family: Georgia, serif;
+
+    font-size: 12px;
+
+    letter-spacing: 3px;
+
+    cursor: pointer;
+
+    position: relative;
+
+    overflow: hidden;
+
+    transition: 0.4s ease;
+
+    box-shadow:
+        0 0 15px rgba(212, 175, 55, 0.15);
+}
+
+.boton:hover {
+    background:
+        linear-gradient(
+            135deg,
+            #8f0f1c,
+            #b51d2a
+        );
+
+    color: white;
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 0 30px rgba(212, 175, 55, 0.35);
+}
+
+
+/* =========================================
+   ROSAS
+========================================= */
+
+.portada::marker {
+    display: none;
+}
+
+
+/* =========================================
+   SEGUNDA SECCIÓN
+========================================= */
+
+.bienvenida {
+    min-height: 100vh;
+
+    position: relative;
+
+    overflow: hidden;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 80px 25px;
+
+    background:
+        radial-gradient(
+            circle at 20% 40%,
+            rgba(116, 11, 23, 0.28),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 80% 60%,
+            rgba(212, 175, 55, 0.12),
+            transparent 25%
+        ),
+        linear-gradient(
+            135deg,
+            #090505,
+            #1d0707,
+            #080303
+        );
+
+    border-top: 1px solid var(--dorado-oscuro);
+}
+
+
+/* =========================================
+   TÍTULO DE SECCIÓN
+========================================= */
+
+.titulo-seccion {
+    font-size: clamp(48px, 10vw, 82px);
+
+    font-weight: normal;
+
+    font-style: italic;
+
+    margin: 20px 0 30px;
+
+    background:
+        linear-gradient(
+            120deg,
+            #c9952e,
+            #f6d77a,
+            #fff4b0,
+            #d9a936,
+            #ffe08a
+        );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+
+    background-size: 300% auto;
+
+    animation: dorado 7s linear infinite;
+}
+
+
+/* =========================================
+   TEXTO DE BIENVENIDA
+========================================= */
+
+.texto-bienvenida {
+    max-width: 560px;
+
+    font-size: 18px;
+
+    line-height: 2;
+
+    color: #f6dfb0;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   ADORNOS
+========================================= */
+
+.adorno {
+    font-size: 28px;
+
+    color: var(--dorado);
+
+    margin: 12px 0;
+
+    text-shadow:
+        0 0 12px rgba(212, 175, 55, 0.7);
+}
+
+
+/* =========================================
+   PÉTALOS
+========================================= */
+
+.petalo {
+    position: fixed;
+
+    top: -50px;
+
+    z-index: 20;
+
+    pointer-events: none;
+
+    color: #9f1724;
+
+    font-size: 20px;
+
+    opacity: 0;
+
+    animation: caer linear infinite;
+
+    filter:
+        drop-shadow(
+            0 0 5px rgba(170, 20, 30, 0.5)
+        );
+}
+
+
+/* posiciones */
+
+.petalo:nth-child(1) {
+    left: 5%;
+    animation-duration: 8s;
+    animation-delay: 0s;
+}
+
+.petalo:nth-child(2) {
+    left: 15%;
+    animation-duration: 11s;
+    animation-delay: 2s;
+}
+
+.petalo:nth-child(3) {
+    left: 27%;
+    animation-duration: 9s;
+    animation-delay: 4s;
+}
+
+.petalo:nth-child(4) {
+    left: 40%;
+    animation-duration: 12s;
+    animation-delay: 1s;
+}
+
+.petalo:nth-child(5) {
+    left: 53%;
+    animation-duration: 10s;
+    animation-delay: 5s;
+}
+
+.petalo:nth-child(6) {
+    left: 65%;
+    animation-duration: 13s;
+    animation-delay: 3s;
+}
+
+.petalo:nth-child(7) {
+    left: 78%;
+    animation-duration: 9s;
+    animation-delay: 6s;
+}
+
+.petalo:nth-child(8) {
+    left: 90%;
+    animation-duration: 12s;
+    animation-delay: 2s;
+}
+
+
+/* =========================================
+   ANIMACIONES
+========================================= */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes dorado {
+
+    0% {
+        background-position: 0% center;
+    }
+
+    100% {
+        background-position: 300% center;
+    }
+}
+
+
+@keyframes caer {
+
+    0% {
+        transform:
+            translateY(-50px)
+            rotate(0deg)
+            translateX(0);
+
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.9;
+    }
+
+    50% {
+        transform:
+            translateY(50vh)
+            rotate(180deg)
+            translateX(40px);
+    }
+
+    100% {
+        transform:
+            translateY(110vh)
+            rotate(360deg)
+            translateX(-40px);
+
+        opacity: 0;
+    }
+}
+
+
+/* =========================================
+   CELULAR
+========================================= */
+
+@media (max-width: 600px) {
+
+    .contenido {
+        padding: 50px 20px;
+    }
+
+    .pequeno {
+        font-size: 10px;
+        letter-spacing: 4px;
+    }
+
+    .fecha {
+        font-size: 11px;
+        letter-spacing: 4px;
+    }
+
+    .mensaje {
+        font-size: 15px;
+    }
+
+    .boton {
+        padding: 15px 25px;
+    }
+
+    .petalo {
+        font-size: 16px;
+    }
+}
+/* =========================================
+   SECCIONES GENERALES
+========================================= */
+
+.seccion-evento,
+.seccion-familia,
+.seccion-vestimenta,
+.seccion-regalos,
+.seccion-confirmacion,
+.despedida {
+
+    min-height: 100vh;
+
+    position: relative;
+
+    overflow: hidden;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 90px 25px;
+
+    border-top: 1px solid rgba(212, 175, 55, 0.35);
+
+    background:
+        radial-gradient(
+            circle at 50% 40%,
+            rgba(102, 8, 20, 0.22),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #090506,
+            #170609,
+            #080304
+        );
+}
+
+
+/* =========================================
+   TARJETAS DEL EVENTO
+========================================= */
+
+.tarjeta-evento {
+
+    width: min(90%, 500px);
+
+    margin: 12px 0;
+
+    padding: 25px 30px;
+
+    border: 1px solid rgba(212, 175, 55, 0.45);
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(60, 8, 8, 0.65),
+            rgba(10, 3, 5, 0.8)
+        );
+
+    box-shadow:
+        0 0 25px rgba(0, 0, 0, 0.35),
+        inset 0 0 20px rgba(212, 175, 55, 0.03);
+
+    transition: 0.4s ease;
+}
+
+
+.tarjeta-evento:hover {
+
+    transform: translateY(-5px);
+
+    border-color: var(--dorado);
+
+    box-shadow:
+        0 0 25px rgba(212, 175, 55, 0.15);
+}
+
+
+.tarjeta-evento h3 {
+
+    color: var(--dorado-claro);
+
+    font-size: 22px;
+
+    font-weight: normal;
+
+    margin-bottom: 10px;
+}
+
+
+.tarjeta-evento p {
+
+    color: #eadbb7;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+}
+
+
+.icono-evento {
+
+    font-size: 25px;
+
+    margin-bottom: 8px;
+
+    color: var(--dorado);
+
+    filter:
+        drop-shadow(
+            0 0 6px rgba(212, 175, 55, 0.5)
+        );
+}
+
+
+/* =========================================
+   BOTONES DE ENLACE
+========================================= */
+
+.seccion-evento .boton {
+
+    display: inline-block;
+
+    text-decoration: none;
+
+    margin-top: 25px;
+}
+
+
+/* =========================================
+   FAMILIA
+========================================= */
+
+.seccion-familia {
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(105, 8, 8, 0.28),
+            transparent 45%
+        ),
+        #080304;
+}
+
+
+.seccion-familia .texto-bienvenida {
+
+    margin-bottom: 5px;
+
+    font-size: 23px;
+
+    color: var(--dorado-claro);
+
+}
+
+
+/* =========================================
+   VESTIMENTA
+========================================= */
+
+.seccion-vestimenta {
+
+    background:
+        radial-gradient(
+            circle at 50% 30%,
+            rgba(212, 175, 55, 0.10),
+            transparent 35%
+        ),
+        #090506;
+}
+
+
+.colores-vestimenta {
+
+    width: min(90%, 650px);
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 18px;
+
+    margin-top: 25px;
+}
+
+
+.color-vestimenta {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 15px;
+
+    border: 1px solid rgba(212, 175, 55, 0.25);
+
+    background: rgba(255, 255, 255, 0.025);
+
+    color: #eadbb7;
+
+    text-align: left;
+}
+
+
+.muestra {
+
+    width: 35px;
+
+    height: 35px;
+
+    min-width: 35px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    box-shadow:
+        0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+
+.beige {
+    background: #d9c3a5;
+}
+
+.gris {
+    background: #35363a;
+}
+
+.azul {
+    background: #101d3b;
+}
+
+.verde {
+    background: #176b45;
+}
+
+.marron {
+    background: #75402b;
+}
+
+
+.color-vestimenta p {
+
+    font-size: 14px;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================
+   REGALOS
+========================================= */
+
+.lista-regalos {
+
+    width: min(90%, 600px);
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 15px;
+
+    margin-top: 25px;
+}
+
+
+.lista-regalos span {
+
+    padding: 18px;
+
+    border: 1px solid rgba(212, 175, 55, 0.35);
+
+    background:
+        rgba(65, 7, 7, 0.45);
+
+    color: #eadbb7;
+
+    transition: 0.3s ease;
+}
+
+
+.lista-regalos span:hover {
+
+    border-color: var(--dorado);
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   CONFIRMACIÓN
+========================================= */
+
+.seccion-confirmacion {
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(143, 15, 28, 0.25),
+            transparent 40%
+        ),
+        linear-gradient(
+            135deg,
+            #080304,
+            #210707,
+            #080304
+        );
+}
+
+
+.seccion-confirmacion .boton {
+
+    text-decoration: none;
+
+    display: inline-block;
+
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   DESPEDIDA
+========================================= */
+
+.despedida {
+
+    min-height: 70vh;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(212, 175, 55, 0.08),
+            transparent 40%
+        ),
+        #060203;
+}
+
+
+/* =========================================
+   ADORNOS EXTRA
+========================================= */
+
+.seccion-evento::before,
+.seccion-familia::before,
+.seccion-vestimenta::before,
+.seccion-regalos::before,
+.seccion-confirmacion::before,
+.despedida::before {
+
+    content: "✦";
+
+    position: absolute;
+
+    top: 25px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: var(--dorado);
+
+    font-size: 18px;
+
+    text-shadow:
+        0 0 10px rgba(212, 175, 55, 0.7);
+}
+
+
+/* =========================================
+   CELULAR
+========================================= */
+
+@media (max-width: 600px) {
+
+    .seccion-evento,
+    .seccion-familia,
+    .seccion-vestimenta,
+    .seccion-regalos,
+    .seccion-confirmacion,
+    .despedida {
+
+        padding: 80px 18px;
+    }
+
+
+    .colores-vestimenta {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .lista-regalos {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .tarjeta-evento {
+
+        width: 95%;
+
+        padding: 22px 18px;
+
+    }
+
+
+    .seccion-familia .texto-bienvenida {
+
+        font-size: 20px;
+
+    }
+
+}
+/* =========================================
+   TRANSICIÓN AL ABRIR LA INVITACIÓN
+========================================= */
+
+.portada {
+
+    transition:
+        opacity 1s ease,
+        transform 1s ease;
+
+}
+
+
+/* Cuando se abre */
+
+.portada.oculta {
+
+    opacity: 0;
+
+    transform: scale(1.05);
+
+    pointer-events: none;
+
+}
+
+
+/* La invitación comienza ligeramente escondida */
+
+#invitacion {
+
+    opacity: 0;
+
+    transform: translateY(40px);
+
+    transition:
+        opacity 1.2s ease,
+        transform 1.2s ease;
+
+}
+
+
+/* Cuando aparece */
+
+#invitacion.visible {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+}
+/* =========================================
+   LIBRO ENCANTADO
+========================================= */
+
+.libro-seccion {
+
+    min-height: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+
+    padding: 40px 20px;
+
+    overflow: hidden;
+    
+    background: transparent;
+}
+
+
+/* =========================================
+   LIBRO
+========================================= */
+
+.libro {
+
+    width: min(900px, 92vw);
+
+    min-height: 520px;
+
+    display: flex;
+
+    position: relative;
+
+    perspective: 1800px;
+
+    transform-style: preserve-3d;
+
+    filter:
+        drop-shadow(
+            0 25px 40px rgba(0, 0, 0, 0.7)
+        );
+
+}
+
+
+/* =========================================
+   PÁGINAS
+========================================= */
+
+.pagina {
+
+    width: 50%;
+
+    min-height: 520px;
+
+    position: relative;
+
+    padding: 55px 45px;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    overflow: hidden;
+        transform-style: preserve-3d;
+
+    backface-visibility: hidden;
+
+    transition:
+        transform 1.6s cubic-bezier(0.77, 0, 0.18, 1);
+    
+}
+/* Página izquierda */
+
+.pagina-izquierda {
+
+    transform-origin: right center;
+
+}
+
+
+/* Página derecha */
+
+.pagina-derecha {
+
+    transform-origin: left center;
+
+}
+
+
+
+/* =========================================
+   PÁGINA IZQUIERDA
+========================================= */
+
+.pagina-izquierda {
+
+    background:
+    linear-gradient(
+        to bottom,
+        #8f0d0d 0%,
+        #3d0505 100%
+    );
+        
+
+    color: #f4d06f;
+
+    border-radius:
+        8px 0 0 8px;
+
+    box-shadow:
+        inset -15px 0 25px rgba(70, 30, 10, 0.15);
+}
+
+
+/* =========================================
+   PÁGINA DERECHA
+========================================= */
+
+.pagina-derecha {
+
+    background:
+    radial-gradient(
+        circle at center,
+        rgba(150, 10, 25, 0.32),
+        transparent 48%
+    ),
+    #120307;
+
+    color: #f2d98e;
+
+    border-radius:
+        0 8px 8px 0;
+
+    box-shadow:
+        inset 15px 0 25px rgba(70, 0, 0, 0.35);
+}
+
+
+/* =========================================
+   TEXTO DEL LIBRO
+========================================= */
+
+.libro-subtitulo {
+
+    font-size: 13px;
+
+    letter-spacing: 5px;
+
+    color: #8d2f2f;
+
+    margin-bottom: 15px;
+}
+
+
+.pagina-izquierda h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 5vw, 60px);
+    font-style: italic;
+
+    color: transparent;
+
+    background: linear-gradient(
+        120deg,
+        #c9952e,
+        #f6d77a,
+        #fff4b0,
+        #d9a936,
+        #ffe08a,
+        #c9952e
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    background-size: 300% auto;
+    animation: dorado 7s linear infinite;
+
+    margin: 10px 0;
+}
+
+
+
+.adorno-libro {
+
+    font-size: 30px;
+
+    color: #b68a32;
+
+    margin: 10px 0;
+}
+
+
+.mensaje-libro {
+
+    max-width: 420px;
+
+    font-family: Georgia, serif;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    color: #5a2c2c;
+
+    margin: 10px 0;
+}
+
+
+.decoracion-pagina {
+
+    color: #b58a35;
+
+    font-size: 22px;
+
+    margin: 10px;
+}
+
+
+/* =========================================
+   ROSA ENCANTADA
+========================================= */
+
+.rosa-encantada {
+
+    position: relative;
+
+    width: 250px;
+
+    height: 330px;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: center;
+}
+
+
+/* =========================================
+   CAMPANA DE CRISTAL
+========================================= */
+
+.copa-rosa {
+
+    position: relative;
+
+    width: 190px;
+
+    height: 270px;
+
+    border: 2px solid rgba(230, 200, 140, 0.65);
+
+    border-radius:
+        95px 95px 25px 25px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,0.03),
+            rgba(255,255,255,0.12),
+            rgba(255,255,255,0.02)
+        );
+
+    box-shadow:
+
+        inset 0 0 30px rgba(255,255,255,0.08),
+
+        0 0 25px rgba(212,175,55,0.18);
+}
+
+
+/* =========================================
+   ROSA
+========================================= */
+
+.rosa {
+    position: absolute;
+    left: 100%;
+    top: 38%;
+
+    transform: translate(-50%, -50%);
+
+    width: 500px;
+    height: 500px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    filter:
+        drop-shadow(
+            0 0 15px rgba(255, 30, 30, 0.45)
+        );
+
+    animation:
+        brilloRosa 3s ease-in-out infinite;
+}
+
+.rosa img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    object-position: center;
+
+    display: block;
+}
+
+
+@keyframes brilloRosa {
+
+    0%,
+    100% {
+
+        filter:
+            drop-shadow(
+                0 0 8px rgba(255, 30, 30, 0.25)
+            );
+
+    }
+
+    50% {
+
+        filter:
+            drop-shadow(
+                0 0 25px rgba(255, 30, 30, 0.7)
+            );
+
+    }
+}
+
+
+/* =========================================
+   TEXTO DE LA ROSA
+========================================= */
+
+.texto-rosa {
+
+    margin-top: 20px;
+
+    font-family: Georgia, serif;
+
+    font-style: italic;
+
+    color: #d8b45c;
+
+    letter-spacing: 2px;
+
+    font-size: 17px;
+}
+
+
+/* =========================================
+   CELULAR
+========================================= */
+
+@media (max-width: 700px) {
+
+    .libro {
+
+        flex-direction: column;
+
+        width: 94vw;
+
+    }
+
+
+    .pagina {
+
+        width: 100%;
+
+        min-height: 430px;
+
+        padding: 45px 25px;
+
+    }
+
+
+    .pagina-izquierda {
+
+        border-radius:
+            8px 8px 0 0;
+
+    }
+
+
+    .pagina-derecha {
+
+        border-radius:
+            0 0 8px 8px;
+
+    }
+
+
+    .rosa-encantada {
+
+        transform: scale(0.85);
+        animation: brilloRosa 3s ease-in-out infinite;
+
+    } @keyframes brilloRosa {
+
+    0% {
+        filter: drop-shadow(0 0 3px rgba(255, 180, 80, 0.2));
+    }
+
+    50% {
+        filter: drop-shadow(0 0 18px rgba(255, 210, 100, 0.9));
+    }
+
+    100% {
+        filter: drop-shadow(0 0 3px rgba(255, 180, 80, 0.2));
+    }
+
+}
+
+}
+
+/* =========================================
+   APERTURA MÁGICA DEL LIBRO
+========================================= */
+
+.libro .pagina-izquierda,
+.libro .pagina-derecha {
+    transition: transform 1.8s cubic-bezier(0.65, 0, 0.35, 1);
+    transform-style: preserve-3d;
+}
+
+/* LIBRO CERRADO */
+.libro .pagina-izquierda {
+    transform-origin: right center;
+    transform: rotateY(0deg);
+}
+
+.libro .pagina-derecha {
+    transform-origin: left center;
+    transform: rotateY(-90deg);
+}
+
+/* LIBRO ABIERTO */
+.libro.abierto .pagina-izquierda {
+    transform: rotateY(0deg);
+}
+
+.libro.abierto .pagina-derecha {
+    transform: rotateY(0deg);
+}
+/* =========================================
+   PÉTALOS DE ROSA
+========================================= */
+
+.petalos {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 20;
+}
+
+.petalo {
+    position: absolute;
+    top: -40px;
+
+    width: 100px;
+    height: 75px;
+
+    background-image: url("petalo.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    opacity: 0.9;
+
+    filter: drop-shadow(0 0 3px rgba(255, 60, 60, 0.25));
+
+    animation: caerPetalo linear infinite;
+}
+
+
+
+@keyframes caerPetalo {
+
+    0% {
+        transform:
+            translateY(-40px)
+            translateX(0)
+            rotate(0deg);
+
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.9;
+    }
+
+    25% {
+        transform:
+            translateY(25vh)
+            translateX(35px)
+            rotate(100deg);
+    }
+
+    50% {
+        transform:
+            translateY(50vh)
+            translateX(-25px)
+            rotate(220deg);
+    }
+
+    75% {
+        transform:
+            translateY(75vh)
+            translateX(40px)
+            rotate(300deg);
+    }
+
+    100% {
+        transform:
+            translateY(110vh)
+            translateX(-30px)
+            rotate(420deg);
+
+        opacity: 0;
+    }
+
+}
+/* ==========================================
+   ✨ PARTÍCULAS DORADAS
+   ========================================== */
+
+.particulas-doradas {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 5;
+}
+
+.particula {
+    position: absolute;
+
+    width: 4px;
+    height: 4px;
+
+    background: #f6d77a;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 5px #f6d77a,
+        0 0 12px rgba(246, 215, 122, 0.8);
+
+    animation: brillarParticula ease-in-out infinite;
+}
+
+
+/* ==========================================
+   ✨ ANIMACIÓN DE LAS PARTÍCULAS
+   ========================================== */
+
+@keyframes brillarParticula {
+
+    0% {
+        opacity: 0;
+        transform: scale(0.3);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.4);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(0.3);
+    }
+
+}
+
+
+/* ==========================================
+   ✨ LUCES FLOTANTES
+   ========================================== */
+
+.luces-flotantes {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 4;
+}
+
+.luz-flotante {
+    position: absolute;
+
+    width: 7px;
+    height: 7px;
+
+    background: #ffe9a3;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 8px #ffe9a3,
+        0 0 18px rgba(255, 220, 120, 0.8),
+        0 0 30px rgba(255, 200, 80, 0.5);
+
+    animation: flotarLuz ease-in-out infinite;
+}
+
+
+/* ==========================================
+   ✨ MOVIMIENTO DE LAS LUCES
+   ========================================== */
+
+@keyframes flotarLuz {
+
+    0% {
+        opacity: 0;
+        transform: translate(0, 20px) scale(0.5);
+    }
+
+    25% {
+        opacity: 0.8;
+    }
+
+    50% {
+        opacity: 1;
+        transform: translate(20px, -30px) scale(1);
+    }
+
+    75% {
+        opacity: 0.7;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-15px, -70px) scale(0.5);
+    }
+
+}
+/* =========================================
+   🏰 CASTILLO REALISTA DE FONDO
+   ========================================= */
+
+.castillo-fondo {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 70%;
+
+    pointer-events: none;
+
+    z-index: 0;
+
+    overflow: hidden;
+
+    opacity: 0.72;
+
+    background-image: url("img/castillo.png");
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+
+    filter:
+        brightness(0.55)
+        saturate(0.8)
+        blur(0.4px);
+
+    mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        rgba(0,0,0,0.45) 20%,
+        black 55%,
+        black 100%
+    );
+    mix-blend-mode: screen;
+}
+.castillo-fondo::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            to bottom,
+            transparent 0%,
+            rgba(30, 4, 12, 0.15) 35%,
+            rgba(20, 3, 10, 0.65) 100%
+        );
+
+    pointer-events: none;
+}
+
+/* ===== CORRECCIÓN DORADO DE LA PÁGINA IZQUIERDA ===== */
+
+.pagina-izquierda .titulo-seccion {
+    background-image: linear-gradient(
+        120deg,
+        #c9952e,
+        #f6d77a,
+        #fff4b0,
+        #d9a936,
+        #ffe08a,
+        #c9952e
+    ) !important;
+
+    background-size: 300% auto !important;
+    background-clip: text !important;
+    -webkit-background-clip: text !important;
+    color: transparent !important;
+
+    background-position: 200% center !important;
+    animation: dorado 7s linear infinite !important;
+}
+/* =====================================================
+   ✨ CORRECCIÓN FINAL - TEXTO DORADO PÁGINA IZQUIERDA
+   ===================================================== */
+
+.pagina-izquierda .libro-subtitulo {
+    color: #f6d77a !important;
+}
+
+.pagina-izquierda .texto-bienvenida {
+    color: #f6d77a !important;
+}
+
+.pagina-izquierda p {
+    color: #f6d77a !important;
+}
+
+.pagina-izquierda h2 {
+    color: #f6d77a !important;
+}
+/* ANIMACIÓN DEL BRILLO DORADO */
+@keyframes dorado {
+    0% {
+        background-position: 200% center;
+    }
+
+    100% {
+        background-position: -100% center;
+    }
+}
